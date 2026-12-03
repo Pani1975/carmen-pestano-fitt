@@ -1128,13 +1128,12 @@
           </div>
 
           <!--
-            FORMULARIO → GOOGLE FORMS
-            Las respuestas llegan al Google Form «Participa · Candidatura Carmen Pestano
-            Hernández (FITT 2026–2030)» de la cuenta de Google de la candidatura.
-            La dirección y los identificadores de cada pregunta están en GOOGLE_FORM (en el <script>).
+            FORMULARIO FORMSPREE
+            1) Crea un formulario en https://formspree.io
+            2) Sustituye XXXXXXXX en el atributo action por tu ID real.
           -->
           <div class="formulario revelar">
-            <form id="formParticipa" novalidate>
+            <form id="formParticipa" action="https://formspree.io/f/mjyrbobz" method="POST" novalidate>
               <div class="form__fila form__fila--doble">
                 <div class="campo">
                   <label for="nombre">Nombre <span class="req" aria-hidden="true">*</span></label>
@@ -1166,6 +1165,8 @@
                 <span class="campo__error" aria-live="polite"></span>
               </div>
 
+              <!-- Asunto del email que recibirás en Formspree -->
+              <input type="hidden" name="_subject" value="Nuevo mensaje desde la web de la candidatura" />
               <!-- Campo trampa anti-spam (no lo rellenan las personas) -->
               <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
@@ -1382,18 +1383,7 @@
       }
     })();
 
-    /* ---- Formulario (envío a Google Forms, sin recargar) ----
-       Si cambias las preguntas del Google Form, actualiza aquí sus identificadores
-       (se ven en el código de la página pública del formulario: entry.XXXXXXXX). */
-    const GOOGLE_FORM = {
-      url: 'https://docs.google.com/forms/d/e/1FAIpQLSeg-ff54iAeTO7XWuzxHdId5zCZ2F5rEJ8BRfNxWc-Mvkp3vg/formResponse',
-      campos: {
-        nombre:  'entry.1387201393',
-        email:   'entry.1259320827',
-        tipo:    'entry.1110716062',
-        mensaje: 'entry.840470859'
-      }
-    };
+    /* ---- Formulario (Formspree vía fetch, sin recargar) ---- */
     const form = document.getElementById('formParticipa');
     const btnEnviar = document.getElementById('btnEnviar');
     const avisoError = document.getElementById('avisoError');
@@ -1430,30 +1420,35 @@
 
       if (!validar()) return;
 
-      // Campo trampa anti-spam: si lo rellena un robot, fingimos que se ha enviado
-      const trampa = form.querySelector('[name="_gotcha"]');
-      const esRobot = trampa && trampa.value;
+      // Aviso si aún no se ha configurado el ID de Formspree
+      if (form.action.includes('XXXXXXXX')) {
+        avisoError.textContent = 'Formulario sin configurar: sustituye XXXXXXXX en el atributo action por tu ID de Formspree.';
+        avisoError.classList.add('visible');
+        return;
+      }
 
       btnEnviar.disabled = true;
       btnEnviar.textContent = 'Enviando…';
 
       try {
-        if (!esRobot) {
-          const datos = new URLSearchParams();
-          datos.append(GOOGLE_FORM.campos.nombre, form.nombre.value.trim());
-          datos.append(GOOGLE_FORM.campos.email, form.email.value.trim());
-          datos.append(GOOGLE_FORM.campos.tipo, form.querySelector('[name="tipo"]:checked').value);
-          datos.append(GOOGLE_FORM.campos.mensaje, form.mensaje.value.trim());
-          // Google no permite leer su respuesta desde otra web (modo no-cors):
-          // si la petición sale sin error de red, damos el envío por bueno.
-          await fetch(GOOGLE_FORM.url, { method: 'POST', mode: 'no-cors', body: datos });
+        const respuesta = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (respuesta.ok) {
+          form.reset();
+          form.style.display = 'none';
+          confirmacion.classList.add('visible');
+          confirmacion.focus();
+        } else {
+          const datos = await respuesta.json().catch(() => ({}));
+          const detalle = datos.errors ? datos.errors.map(e => e.message).join(' ') : '';
+          throw new Error(detalle || 'Respuesta no válida del servidor.');
         }
-        form.reset();
-        form.style.display = 'none';
-        confirmacion.classList.add('visible');
-        confirmacion.focus();
       } catch (err) {
-        avisoError.textContent = 'No se pudo enviar el mensaje. Comprueba tu conexión e inténtalo de nuevo.';
+        avisoError.textContent = 'No se pudo enviar el mensaje. Inténtalo de nuevo en unos minutos. ' + (err.message || '');
         avisoError.classList.add('visible');
       } finally {
         btnEnviar.disabled = false;
