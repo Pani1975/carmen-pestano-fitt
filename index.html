@@ -248,7 +248,7 @@
     /* Ejes de gestión */
     .ejes { display: grid; gap: 20px; }
     @media (min-width: 800px) { .ejes { grid-template-columns: repeat(3, 1fr); } }
-    .eje { background: #fff; border: 1px solid var(--borde); border-top: 4px solid var(--azul); border-radius: var(--radio); padding: 26px 24px; }
+    .eje { background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: 26px 24px; }
     .eje__letra {
       display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; margin-bottom: 14px;
       background: var(--lima); color: var(--azul-oscuro); font-family: var(--f-titulo); font-weight: 800; font-size: 1.2rem;
@@ -534,8 +534,6 @@
     .deporte:nth-child(2)::before { background: var(--verde); }
     .deporte:nth-child(3)::before { background: var(--naranja); }
     .deporte:nth-child(4)::before { background: var(--azul); }
-    .eje:nth-child(2) { border-top-color: var(--verde); }
-    .eje:nth-child(3) { border-top-color: var(--naranja); }
     .horizonte:nth-child(3) .horizonte__plazo { background: var(--verde); }
     .hero__lema { color: var(--lima); }
   
