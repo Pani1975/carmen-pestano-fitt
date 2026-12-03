@@ -225,31 +225,6 @@
     .proyecto__titulo { font-size: 1.15rem; font-weight: 700; margin-bottom: .4em; }
     .proyecto__texto { color: var(--texto-suave); margin: 0; font-size: .96rem; }
 
-    /* Proyecto estrella */
-    .estrella {
-      margin-top: 44px;
-      display: grid; gap: 24px; align-items: center;
-      background: linear-gradient(135deg, var(--azul) 0%, var(--azul-oscuro) 100%);
-      color: #fff; border-radius: calc(var(--radio) + 6px);
-      padding: 36px 28px;
-      box-shadow: 0 16px 40px rgba(6,74,156,.25);
-    }
-    .estrella__icono {
-      width: 76px; height: 76px; border-radius: 50%;
-      display: grid; place-items: center;
-      background: var(--lima); color: var(--azul-oscuro);
-    }
-    .estrella__icono svg { width: 40px; height: 40px; }
-    .estrella__etiqueta {
-      font-family: var(--f-titulo); font-weight: 700; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase;
-      color: var(--lima);
-    }
-    .estrella__titulo { font-size: clamp(1.4rem, 3.5vw, 1.9rem); font-weight: 800; margin: .2em 0 .4em; }
-    .estrella p { opacity: .92; margin: 0; }
-    @media (min-width: 800px) {
-      .estrella { grid-template-columns: auto 1fr; padding: 44px 48px; gap: 36px; }
-    }
-
     /* Visión y barreras */
     .vision {
       background: #fff; border: 1px solid var(--borde); border-radius: calc(var(--radio) + 4px);
@@ -264,7 +239,7 @@
     .barrera p { margin: 0; color: var(--texto-suave); font-size: .92rem; }
 
     .subtitulo { font-size: clamp(1.25rem, 3vw, 1.6rem); font-weight: 800; text-align: center; margin: 0 0 28px; }
-    .ejes + .estrella, .proyectos + .subtitulo, .estrella + .subtitulo { margin-top: 56px; }
+    .proyectos + .subtitulo, .ejes + .subtitulo { margin-top: 56px; }
 
     /* Miniproyectos como etiquetas */
     .chips { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
@@ -278,12 +253,6 @@
       display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; margin-bottom: 14px;
       background: var(--lima); color: var(--azul-oscuro); font-family: var(--f-titulo); font-weight: 800; font-size: 1.2rem;
     }
-
-    /* Fases del Centro de Raquetas */
-    .fases { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 10px; }
-    @media (min-width: 800px) { .fases { grid-template-columns: repeat(3, 1fr); } }
-    .fases li { background: rgba(255,255,255,.1); border-radius: 10px; padding: 12px 14px; font-size: .9rem; }
-    .fases strong { display: block; font-family: var(--f-titulo); color: var(--lima); }
 
     /* Hoja de ruta */
     .ruta { display: grid; gap: 20px; }
@@ -885,25 +854,6 @@
           </article>
         </div>
 
-        <!-- Proyecto estrella -->
-        <div class="estrella revelar">
-          <div class="estrella__icono">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z"/>
-            </svg>
-          </div>
-          <div>
-            <span class="estrella__etiqueta">Proyecto estrella</span>
-            <h3 class="estrella__titulo">Centro de Raquetas de Tenerife</h3>
-            <p>Una sede única para la tecnificación, los torneos y la vida federativa, con pistas para tenis, pickleball, tenis playa y tenis en silla de ruedas, y accesibilidad universal desde el diseño.</p>
-            <ol class="fases">
-              <li><strong>Años 1–2</strong>Estudio de viabilidad, ubicación y modelo de gestión</li>
-              <li><strong>Años 2–3</strong>Financiación, convenios con administraciones y proyecto técnico</li>
-              <li><strong>Años 3–4</strong>Construcción y apertura por fases</li>
-            </ol>
-          </div>
-        </div>
-
         <!-- Hoja de ruta -->
         <h3 class="subtitulo revelar">Hoja de ruta 2026–2030</h3>
         <div class="ruta">
@@ -933,7 +883,7 @@
             <span class="horizonte__plazo">Largo · Años 3–4</span>
             <h3>Tenerife, referente</h3>
             <ul>
-              <li>Construcción y apertura por fases del Centro de Raquetas</li>
+              <li><strong>Centro de Raquetas de Tenerife</strong>: instalación de referencia para los cuatro deportes, accesible y construida por fases</li>
               <li>Gran evento Tenis · Pickleball · Tenis Playa · Tenis en silla de ruedas</li>
               <li>Evaluación pública del impacto del mandato</li>
             </ul>
