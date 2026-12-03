@@ -248,7 +248,7 @@
     /* Ejes de gestión */
     .ejes { display: grid; gap: 20px; }
     @media (min-width: 800px) { .ejes { grid-template-columns: repeat(3, 1fr); } }
-    .eje { background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: 26px 24px; }
+    .eje { background: #fff; box-shadow: var(--sombra); border-radius: var(--radio); padding: 26px 24px; }
     .eje__letra {
       display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; margin-bottom: 14px;
       background: var(--lima); color: var(--azul-oscuro); font-family: var(--f-titulo); font-weight: 800; font-size: 1.2rem;
@@ -900,7 +900,7 @@
         <div class="seccion__cabecera revelar">
           <span class="seccion__etiqueta">Un compromiso con cada estamento</span>
           <h2 class="seccion__titulo">Los cuatro decálogos</h2>
-          <p class="seccion__intro">Diez compromisos concretos para deportistas, clubes, técnicos y árbitros.</p>
+          <p class="seccion__intro">Diez compromisos concretos para deportistas, clubes, técnicos y árbitros de tenis, pickleball, tenis playa y tenis en silla de ruedas.</p>
         </div>
 
         <div class="carrusel revelar" id="carrusel" role="region" aria-roledescription="carrusel" aria-label="Decálogos por estamento">
@@ -926,16 +926,16 @@
                   <p class="slide__sub">Programa FITT 2026–2030</p>
                 </header>
                 <ol class="decalogo">
-                  <li><strong>Tecnificación por zonas</strong><span>Grupos de tecnificación distribuidos por zonas de la isla, con entrenadores cualificados y seguimiento individualizado del rendimiento.</span></li>
+                  <li><strong>Tecnificación por zonas</strong><span>Grupos de tecnificación por zonas de la isla en tenis, pickleball, tenis playa y tenis en silla de ruedas, con entrenadores cualificados y seguimiento individualizado.</span></li>
                   <li><strong>Becas al talento con recursos limitados</strong><span>Programa de becas económicas para deportistas con proyección y recursos limitados, eliminando barreras económicas en el alto nivel.</span></li>
-                  <li><strong>Circuitos propios por categorías</strong><span>Circuitos de competición internos por categorías (benjamín, alevín, infantil, cadete, júnior y sénior) con clasificaciones actualizadas.</span></li>
-                  <li><strong>Captación e impulso del tenis femenino</strong><span>Campañas específicas de captación para niñas y mujeres, con torneos femeninos propios y visibilización de referentes en la isla.</span></li>
-                  <li><strong>Tenis inclusivo y en silla de ruedas</strong><span>Desarrollo del tenis adaptado con material específico, monitores formados y participación en competiciones nacionales de tenis en silla de ruedas.</span></li>
+                  <li><strong>Circuitos propios por categorías</strong><span>Circuitos de competición en los cuatro deportes, por categorías (benjamín, alevín, infantil, cadete, júnior y sénior) y con clasificaciones actualizadas.</span></li>
+                  <li><strong>Captación e impulso del deporte femenino</strong><span>Campañas de captación para niñas y mujeres en tenis, pickleball, tenis playa y tenis en silla de ruedas, con torneos femeninos propios y referentes visibles.</span></li>
+                  <li><strong>Deporte inclusivo y tenis en silla de ruedas</strong><span>Tenis en silla de ruedas, pickleball adaptado y programas inclusivos, con material específico, monitores formados y acceso a competiciones nacionales.</span></li>
                   <li><strong>Instalaciones accesibles en toda la isla</strong><span>Acuerdo con ayuntamientos para garantizar pistas públicas accesibles y de calidad, con prioridad en zonas de menor oferta deportiva.</span></li>
-                  <li><strong>Campus de verano y escuelas deportivas</strong><span>Campus estivales y escuelas de tenis para captar nuevos jugadores en edades tempranas, con precios ajustados a las familias.</span></li>
+                  <li><strong>Campus de verano y escuelas deportivas</strong><span>Campus estivales y escuelas de tenis, pickleball y tenis playa para captar nuevos jugadores desde edades tempranas, con precios ajustados a las familias.</span></li>
                   <li><strong>Medicina deportiva y seguimiento de salud</strong><span>Convenio con servicios de medicina deportiva para revisiones periódicas, prevención de lesiones y acompañamiento en la recuperación.</span></li>
-                  <li><strong>Licencias con incentivos por modalidad</strong><span>Nuevos modelos de licencia adaptados a las familias: bonos multimodales y licencias combinadas (tenis + pickleball + tenis playa).</span></li>
-                  <li><strong>Impulso de las competiciones veteranas</strong><span>Circuito propio para jugadores veteranos (+35, +45, +55) con categorías diferenciadas, torneos específicos y reconocimiento en la gala anual de la FITT.</span></li>
+                  <li><strong>Licencias con incentivos por modalidad</strong><span>Nuevos modelos de licencia adaptados a las familias: bonos multimodales y licencias combinadas (tenis + pickleball + tenis playa + tenis en silla de ruedas).</span></li>
+                  <li><strong>Impulso de las competiciones veteranas</strong><span>Circuito propio para veteranos (+35, +45, +55) en los cuatro deportes, con categorías diferenciadas, torneos específicos y reconocimiento en la gala anual de la FITT.</span></li>
                 </ol>
               </article>
 
@@ -950,15 +950,15 @@
                   <p class="slide__sub">Programa FITT 2026–2030</p>
                 </header>
                 <ol class="decalogo">
-                  <li><strong>Apoyo material a los clubes</strong><span>Dotación de material deportivo mediante convenios con fabricantes y distribuidores, con precios negociados para clubes federados.</span></li>
+                  <li><strong>Apoyo material a los clubes</strong><span>Material para los cuatro deportes (raquetas, palas, pelotas, redes de playa y sillas deportivas) mediante convenios con fabricantes y precios negociados.</span></li>
                   <li><strong>Licencias adaptadas para familias</strong><span>Nuevos modelos de licencia familiar que reduzcan el coste de federación y faciliten que padres e hijos practiquen juntos.</span></li>
-                  <li><strong>Pistas públicas en zonas sin oferta</strong><span>Acuerdo con ayuntamientos para habilitar pistas en municipios sin instalaciones privadas, con gestión compartida entre la FITT y las corporaciones locales.</span></li>
+                  <li><strong>Pistas públicas en zonas sin oferta</strong><span>Acuerdo con ayuntamientos para habilitar pistas de tenis, pickleball y tenis playa en municipios sin oferta, con gestión compartida entre la FITT y las corporaciones locales.</span></li>
                   <li><strong>Distinción «Club Saludable FITT»</strong><span>Certificación anual para los clubes que promueven hábitos saludables: nutrición, bienestar, desfibriladores y entorno libre de humo.</span></li>
                   <li><strong>Digitalización de trámites federativos</strong><span>Plataforma digital para licencias, inscripciones, comunicaciones y documentación. Cero papel, cero desplazamientos innecesarios.</span></li>
                   <li><strong>Instalaciones accesibles para todos</strong><span>Asesoramiento y apoyo para adaptar las instalaciones a personas con movilidad reducida, cumpliendo estándares de accesibilidad universal.</span></li>
                   <li><strong>Cardioprotección en instalaciones</strong><span>Convenio con servicios de salud para instalar desfibriladores en todos los clubes federados y formación básica en primeros auxilios.</span></li>
-                  <li><strong>Apoyo en la organización de torneos</strong><span>Apoyo técnico, arbitral y de comunicación a los clubes que organicen torneos homologados, reduciendo la carga burocrática.</span></li>
-                  <li><strong>Monitores titulados para escuelas</strong><span>A través de la bolsa de empleo federativa, los clubes acceden a técnicos cualificados con garantías de formación oficial.</span></li>
+                  <li><strong>Apoyo en la organización de torneos</strong><span>Apoyo técnico, arbitral y de comunicación a los clubes que organicen torneos homologados de cualquiera de los cuatro deportes.</span></li>
+                  <li><strong>Monitores titulados para escuelas</strong><span>A través de la bolsa de empleo federativa, los clubes acceden a técnicos titulados en tenis, pickleball, tenis playa y tenis en silla de ruedas.</span></li>
                   <li><strong>Colaboración interinstitucional</strong><span>Acuerdos con ayuntamientos, Cabildo y Gobierno de Canarias para canalizar ayudas, subvenciones y patrocinios para los clubes.</span></li>
                 </ol>
               </article>
@@ -974,15 +974,15 @@
                   <p class="slide__sub">Programa FITT 2026–2030</p>
                 </header>
                 <ol class="decalogo">
-                  <li><strong>Dignificación de la profesión</strong><span>Reconocemos el rol del técnico como pilar del tenis en Tenerife y velaremos por condiciones laborales dignas en los clubes federados.</span></li>
-                  <li><strong>Itinerario oficial de titulación</strong><span>Monitor iniciación → técnico perfeccionamiento → entrenador certificado, con equivalencias con la RFET.</span></li>
+                  <li><strong>Dignificación de la profesión</strong><span>Reconocemos al técnico como pilar de los cuatro deportes en Tenerife y velaremos por condiciones laborales dignas en los clubes federados.</span></li>
+                  <li><strong>Itinerario oficial de titulación</strong><span>Monitor iniciación → técnico perfeccionamiento → entrenador certificado, en tenis, pickleball, tenis playa y tenis en silla de ruedas.</span></li>
                   <li><strong>Formación continua accesible</strong><span>Cursos de actualización pedagógica, metodológica y técnica, con prioridad para técnicos en activo y precios ajustados o gratuitos.</span></li>
-                  <li><strong>Acreditaciones de nivel nacional</strong><span>Acceso a acreditaciones de la Real Federación Española de Tenis para los técnicos de mayor nivel y trayectoria en la isla.</span></li>
+                  <li><strong>Acreditaciones de nivel nacional</strong><span>Acceso a acreditaciones nacionales en las cuatro modalidades para los técnicos de mayor nivel y trayectoria en la isla.</span></li>
                   <li><strong>Bolsa de empleo federativa</strong><span>Gestionada por la FITT, conecta a técnicos titulados con clubes, escuelas y ayuntamientos que buscan profesionales.</span></li>
                   <li><strong>Convenios de FP Dual</strong><span>Acuerdos con centros de FP para que estudiantes de TAFAD y AFYD hagan sus prácticas en clubes federados, con tutores certificados.</span></li>
                   <li><strong>Red de intercambio metodológico</strong><span>Plataforma y encuentros periódicos entre técnicos para compartir métodos, materiales y experiencias.</span></li>
                   <li><strong>Colaboración con universidades</strong><span>Convenios con la ULL y centros de investigación deportiva para incorporar innovación pedagógica y científica a la formación.</span></li>
-                  <li><strong>Formación en tenis adaptado y playa</strong><span>Capacitación específica en tenis en silla de ruedas y tenis playa, abriendo nuevas salidas profesionales.</span></li>
+                  <li><strong>Especialización en cada modalidad</strong><span>Formación específica en pickleball, tenis playa y tenis en silla de ruedas, abriendo nuevas salidas profesionales.</span></li>
                   <li><strong>Canal de participación en la federación</strong><span>Comisión técnica con participación real y mecanismos de propuesta y mejora ante la junta directiva.</span></li>
                 </ol>
               </article>
@@ -998,15 +998,15 @@
                   <p class="slide__sub">Programa FITT 2026–2030</p>
                 </header>
                 <ol class="decalogo">
-                  <li><strong>Formación continua y certificada</strong><span>Cursos de iniciación, perfeccionamiento y certificación con calendario anual publicado y acceso gratuito para árbitros en activo.</span></li>
+                  <li><strong>Formación continua y certificada</strong><span>Cursos de iniciación, perfeccionamiento y certificación en los cuatro deportes, con calendario anual y acceso gratuito para árbitros en activo.</span></li>
                   <li><strong>Retribución justa y transparente</strong><span>Baremo oficial de honorarios actualizado cada año, con remuneraciones dignas y pago en tiempo y forma.</span></li>
-                  <li><strong>Itinerario de carrera arbitral</strong><span>Árbitro auxiliar → silla → torneo → élite, con criterios objetivos de ascenso.</span></li>
+                  <li><strong>Itinerario de carrera arbitral</strong><span>Árbitro auxiliar → juez de silla → juez árbitro → élite, con criterios objetivos de ascenso en cada modalidad.</span></li>
                   <li><strong>Captación entre jóvenes y exjugadores</strong><span>Captación de nuevos árbitros entre jugadores retirados y jóvenes mayores de 16 años, con incentivos de formación inicial.</span></li>
-                  <li><strong>Acreditaciones de nivel nacional</strong><span>Acceso a acreditaciones de la Real Federación Española de Tenis para los árbitros con mayor proyección.</span></li>
+                  <li><strong>Acreditaciones de nivel nacional</strong><span>Acceso a acreditaciones nacionales en las cuatro modalidades para los árbitros con mayor proyección.</span></li>
                   <li><strong>Designaciones en torneos y eventos</strong><span>Sistema de designación objetivo y transparente, con prioridad a árbitros locales y participación en eventos de mayor nivel.</span></li>
                   <li><strong>Reconocimiento público anual</strong><span>Premio al Árbitro/a del Año de la FITT, con reconocimiento en la gala federativa y en medios y redes.</span></li>
                   <li><strong>Canal propio de participación</strong><span>Comunicación formal entre el colectivo arbitral y la junta directiva, con reuniones periódicas y espacio para propuestas.</span></li>
-                  <li><strong>Formación en tenis adaptado</strong><span>Capacitación en arbitraje de tenis en silla de ruedas y tenis playa, con nuevas oportunidades de designación.</span></li>
+                  <li><strong>Reglamentos de cada modalidad</strong><span>Formación en el arbitraje de pickleball, tenis playa y tenis en silla de ruedas, con nuevas oportunidades de designación.</span></li>
                   <li><strong>Dignificación de la función arbitral</strong><span>Protocolo de trato respetuoso al árbitro en todos los eventos FITT, con mecanismos de protección ante actitudes irrespetuosas.</span></li>
                 </ol>
               </article>
